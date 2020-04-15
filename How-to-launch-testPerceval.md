@@ -20,7 +20,10 @@ All the results are printed in the console.
 
 # How to use it
 
-In this github, you will find in sandbox/python/testPerceval two files : 
+You will need to have Python 3.6 installed on your machine.
+Also, i created a python virtual environment and i recommend you to do the same.
+
+In this GitHub, you will find in sandbox/python/testPerceval two files : 
 - testPerceval.py
 - requirements.txt
 
