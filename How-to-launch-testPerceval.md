@@ -9,6 +9,7 @@ What can you do in the module :
 2. Count the mails send by a person (you will specify her name)
 3. Print the 5 first messages of the archive (so you can know the structure of a message)
 4. Search a keyword (this will search a word/string in the content of all the messages)
+5. Build a JSON with N first messages
 
 # Inputs
 
@@ -17,6 +18,7 @@ Depends on what action you're gonna do, you will be asked to enter a name, keywo
 # Output
 
 All the results are printed in the console.
+If you choose to build a JSON, it's save at sandbox/data/json
 
 # How to use it
 
