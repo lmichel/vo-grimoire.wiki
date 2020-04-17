@@ -51,6 +51,8 @@ In this GitHub, you will find in sandbox/python/testPerceval :
 
 You will need to pip install -r requirements.txt.
 
+### IMPORTANT : you have to be at ../sandbox/python/testPerceval/test
+
 Then for launching the module : python testPerceval.py
 
 Then you will be asked to type a number corresponding of the action you wanna do.
