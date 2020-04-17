@@ -22,7 +22,10 @@ Depends on what action you're gonna do, you will be asked to enter a name, keywo
 # Output
 
 All the results are printed in the console.
-If you choose to build a JSON, it's save at sandbox/data/json
+
+If you choose to build a JSON, it's save at sandbox/data/json.
+
+If you choose to save the mails into elasticSearch, the index is mails.
 
 # How to use it
 
