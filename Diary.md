@@ -6,4 +6,4 @@
 
 [Jeudi 16/04/2020](https://github.com/lmichel/vo-grimoire/wiki/Jeudi-16-04-2020)
 
-[Vendredi 17/04/2020](https://github.com/lmichel/vo-grimoire/wiki/Vendreid-17-04-2020)
+[Vendredi 17/04/2020](https://github.com/lmichel/vo-grimoire/wiki/Vendredi-17-04-2020)
