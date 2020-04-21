@@ -14,6 +14,7 @@ What can you do in the module :
 7. Display all the senders of mails
 8. Delete all the date in ElasticSearch
 9. Print Info on how to launch ElasticSearch
+10. Execute a Json query
 
 # Inputs
 
