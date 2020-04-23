@@ -1,4 +1,4 @@
-# How to use elasticer.py
+# How to use percevaler.py
 
 This module, allow you to print messages of an mbox repository, search a keyword, print the 5 first messages of the mbox
 
