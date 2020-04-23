@@ -4,4 +4,4 @@
 
 [How to use downloader.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-downloader.py)
 
-[How to use elasticer.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-elasticer.py)
+[How to use percevaler.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-percevaler.py)
