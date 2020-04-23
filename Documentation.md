@@ -3,3 +3,5 @@
 [How to launch testPerceval.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-launch-testPerceval)
 
 [How to use downloader.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-downloader.py)
+
+[How to use elasticer.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-elasticer.py)
