@@ -7,3 +7,5 @@
 [How to use percevaler.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-percevaler.py)
 
 [How to use elasticer.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-elasticer.py)
+
+[How to use threadingMails.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-threadingMails.py)
