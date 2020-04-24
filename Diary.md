@@ -15,3 +15,5 @@
 [Mercredi 22/04/2020](https://github.com/lmichel/vo-grimoire/wiki/Mercredi-22-04-2020)
 
 [Jeudi 23/04/2020](https://github.com/lmichel/vo-grimoire/wiki/Jeudi-23-04-2020)
+
+[Vendredi 24/04/2020](https://github.com/lmichel/vo-grimoire/wiki/Vendredi-24-04-2020)
