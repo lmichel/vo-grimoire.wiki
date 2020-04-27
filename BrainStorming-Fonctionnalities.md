@@ -1,3 +1,5 @@
+## This page is here to write all the functionalities that may be implemented on the website.
+
 ### Search a keyword/phrase in the mail in :
 * Subject
 * Author
