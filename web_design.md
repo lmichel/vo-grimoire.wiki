@@ -1,6 +1,6 @@
 # Web Design
 
-[WebDesign](https://github.com/lmichel/vo-grimoire/wiki/WebDesign-27-04-2020)
+[WebDesign](https://github.com/lmichel/vo-grimoire/wiki/WebDesign)
 
 [Brainstorming Functionalities](https://github.com/lmichel/vo-grimoire/wiki/BrainStorming-Fonctionnalities)
 
