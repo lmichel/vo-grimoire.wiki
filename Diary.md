@@ -28,4 +28,4 @@
 
 [Lundi 04/05/2020](https://github.com/lmichel/vo-grimoire/wiki/Lundi-04-05-2020)
 
-[Mardi 05/05/2020](https://github.com/lmichel/vo-grimoire/wiki/Lundi-05-05-2020)
+[Mardi 05/05/2020](https://github.com/lmichel/vo-grimoire/wiki/Mardi-05-05-2020)
