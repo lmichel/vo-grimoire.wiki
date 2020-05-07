@@ -32,4 +32,4 @@
 
 [Mercredi 06/05/2020](https://github.com/lmichel/vo-grimoire/wiki/Mercredi-06-05-2020)
 
-[Jeudi 07/05/2020](https://github.com/lmichel/vo-grimoire/wiki/Mercredi-07-05-2020)
+[Jeudi 07/05/2020](https://github.com/lmichel/vo-grimoire/wiki/Jeudi-07-05-2020)
