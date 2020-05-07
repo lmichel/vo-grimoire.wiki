@@ -9,3 +9,5 @@
 [How to use elasticer.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-elasticer.py)
 
 [How to use threadingMails.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-threadingMails.py)
+
+[How to use the website](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-the-website)
