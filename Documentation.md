@@ -11,3 +11,5 @@
 [How to use threadingMails.py](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-threadingMails.py)
 
 [How to use the website](https://github.com/lmichel/vo-grimoire/wiki/How-to-use-the-website)
+
+[Explaination of the algorithm to build threads](https://github.com/lmichel/vo-grimoire/wiki/Explaination-of-the-algorithm-to-build-threads)
