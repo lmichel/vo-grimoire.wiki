@@ -22,3 +22,11 @@
 ![brave_1pNQISmld7](https://user-images.githubusercontent.com/57949409/80724544-43af9f80-8b02-11ea-8882-7bfd70628dd8.png)
 ![brave_DFaTGPuj5s](https://user-images.githubusercontent.com/57949409/80724548-44483600-8b02-11ea-81b1-385a12161e54.png)
 ![brave_TkM6GY99q6](https://user-images.githubusercontent.com/57949409/80724552-45796300-8b02-11ea-80de-4cbf09054d20.png)
+
+# Web Design 6.0
+
+![image](https://user-images.githubusercontent.com/57949409/82219990-59083480-991e-11ea-8cb2-71df9c153e36.png)
+![image](https://user-images.githubusercontent.com/57949409/82220012-632a3300-991e-11ea-8487-d9d34430d6f8.png)
+![image](https://user-images.githubusercontent.com/57949409/82220232-a8e6fb80-991e-11ea-9dde-b2b3d8a52cb6.png)
+![image](https://user-images.githubusercontent.com/57949409/82220396-d8960380-991e-11ea-986b-9265c7a9c689.png)
+![image](https://user-images.githubusercontent.com/57949409/82220475-fbc0b300-991e-11ea-8446-c82c12081fe1.png)
