@@ -61,3 +61,5 @@
 [Vendredi 29/05/2020](https://github.com/lmichel/vo-grimoire/wiki/Vendredi-29-05-2020)
 
 [Mardi 02/06/2020](https://github.com/lmichel/vo-grimoire/wiki/Mardi-02-06-2020)
+
+[Mercredi 03/06/2020](https://github.com/lmichel/vo-grimoire/wiki/Mercredi-03-06-2020)
