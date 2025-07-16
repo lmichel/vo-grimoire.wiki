@@ -128,11 +128,11 @@ Load and index manually the mails:
 
 The delete operation must always be done first.
 
-"" Test the Web application
+## Test the Web application
 
 connect http://serendib2023.astro.unistra.fr/esmail/
 
-It should work
+It should work...
 
 ## Periodic update:
 
