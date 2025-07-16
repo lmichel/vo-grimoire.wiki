@@ -136,7 +136,7 @@ It should work
 
 ## Periodic update:
 
-The mail indices must be updated dayli by a cron job
+The mail indices must be updated daily by a cron job:
 ```
 0 */4 * * * /bin/sh -c 'cd /data-local/git/MailIndexation/serveur/python/launcher && /usr/bin/python3 delete.py && /usr/bin/python3 main.py > /data-local/git/MailIndexation/logs/main.logs 2>&1'
 ```
