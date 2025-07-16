@@ -60,6 +60,7 @@ Install the software;
 cd /data-local/git
 git clone git@github.com:lmichel/vo-grimoire.git  MailIndexation
 cd MailIndexation
+mkdir logs
 ```
 
 Adapt the configuration
@@ -137,5 +138,5 @@ It should work
 
 The mail indices must be updated dayli by a cron job
 ```
-0 */4 * * * /bin/sh -c 'cd /databox/databases/MailIndexation/vo-grimoire/serveur/python/launcher && /usr/bin/python3.6 delete.py && /usr/bin/python3.6 main.py > /databox/databases/MailIndexation/logs/main.logs 2>&1'
+0 */4 * * * /bin/sh -c 'cd /data-local/git/MailIndexation/serveur/python/launcher && /usr/bin/python3 delete.py && /usr/bin/python3 main.py > /data-local/git/MailIndexation/logs/main.logs 2>&1'
 ```
