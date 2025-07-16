@@ -1,17 +1,15 @@
 # Installation
 
-## Install Elastic Search
-
-This procedure is based on the serendib2023 setup parameters 
+This procedures are based on the serendib2023 setup parameters 
 
 ## Install Elastic Search
 
 ```shell
-sudo apt-get install apt-transport-https
-wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-9.0.3-amd64.deb 
-wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-9.0.3-amd64.deb.sha512 
-shasum -a 512 -c elasticsearch-9.0.3-amd64.deb.sha512 
-sudo dpkg -i elasticsearch-9.0.3-amd64.deb 
+% sudo apt-get install apt-transport-https
+% wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-9.0.3-amd64.deb 
+% wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-9.0.3-amd64.deb.sha512 
+% shasum -a 512 -c elasticsearch-9.0.3-amd64.deb.sha512 
+% sudo dpkg -i elasticsearch-9.0.3-amd64.deb 
 ```
 
 The configuraton is located in `/etc/elasticsearch`
@@ -47,6 +45,45 @@ curl http://localhost:9200
 }
 ```
 
+## Install the software
+
+Create the working directory
+
+```bash
+sudo  mkdir /data-local/dbvolumes/mail_indexation
+sudo  chown laurent.michel /data-local/dbvolumes/mail_indexation
+```
+
+Install the software;
+
+```bash
+cd /data-local/git
+git clone git@github.com:lmichel/vo-grimoire.git  MailIndexation
+cd MailIndexation
+```
+
+Adapt the configuration
+
+```bash
+more  serveur/python/launcher/config.json
+{
+  "download_uri" : "http://mail.ivoa.net/pipermail/",
+  "elastic_search_url" : "http://localhost:9200",
+  "mbox_dir": "/data-local/dbvolumes/mail_indexation",
+  "reset_index": 0,
+  "global_index": 1,
+  "limit_request": 150,
+  "mailing_lists": [
+    {
+   ...
+}
+
+grep serendib ./client/ivoa_web/www/index.html 
+        elastic_search_url = "http://serendib2023.astro.unistra.fr/elasticsearch/"
+            if( elastic_search_url.indexOf("serendib") > 0 ) {
+
+```
+
 ## Web Tuning
 
 Edit `/etc/apache2/sites-available/mail_indexation.conf`:
@@ -63,9 +100,42 @@ Edit `/etc/apache2/sites-available/mail_indexation.conf`:
     </Directory>
 ```
 
-Enable this configuration
+Enable this Apache configuration
 
 ```shell
 % a2ensite mail_indexation
 % systemctl reload apache2
+```
+
+## Create virtual env
+
+```bash
+conda create -n elasticsearch python=3.12
+```
+# Operation
+
+## First Run
+
+Load and index manually the mails:
+
+```
+% conda activate elasticsearch
+(elasticsearch)% cd serveur/python/launcher/
+(elasticsearch)% python delete.py 
+(elasticsearch)% python main.py 
+```
+
+The delete operation must always be done first.
+
+"" Test the Web application
+
+connect http://serendib2023.astro.unistra.fr/esmail/
+
+It should work
+
+## Periodic update:
+
+The mail indices must be updated dayli by a cron job
+```
+0 */4 * * * /bin/sh -c 'cd /databox/databases/MailIndexation/vo-grimoire/serveur/python/launcher && /usr/bin/python3.6 delete.py && /usr/bin/python3.6 main.py > /databox/databases/MailIndexation/logs/main.logs 2>&1'
 ```
